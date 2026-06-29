@@ -24,7 +24,7 @@
   "packageManager": "pnpm@10.0.0",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.4.1",
-    "typescript-eslint": "^8.60.0"
+    "eslint": "^10.6.0",
+    "typescript-eslint": "^8.62.1"
   }
 }
